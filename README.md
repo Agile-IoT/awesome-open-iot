@@ -4,6 +4,7 @@ A curated list of awesome open source IoT frameworks, libraries and software.
 
 Note that the list only features components we think are particularly relevant for IoT (e.g they are appropriate for use in embedded IoT devices, deal with the specific constraints of IoT communication networks, etc.). The reader will want to refer to the [Awesome](https://github.com/sindresorhus/awesome) catalog for more references in his/her programming language or technical field of choice.
 
+- [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 - [Awesome Open IoT](#awesome-open-iot)
   * [Connectivity](#connectivity)
     + [Bluetooth 4.0, Bluetooth Smart (BLE)](#bluetooth-40-bluetooth-smart-ble)
@@ -45,6 +46,7 @@ Note that the list only features components we think are particularly relevant f
     + [TLS](#tls)
   * [Workflow management](#workflow-management)
 - [Contributing](#contributing)
+- [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline with visual dashboard, one-click install, and auto-update.
 
 ## Connectivity
 
