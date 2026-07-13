@@ -167,6 +167,7 @@ See [awesome-dataviz](https://github.com/fasouto/awesome-dataviz).
 | [Eclipse Kura](https://eclipse.org/kura) <br> [![GitHub stars](https://img.shields.io/github/stars/eclipse/kura.svg?style=social&label=Star&maxAge=2592000)]() | Eclipse Kura is a Java/OSGi-based framework for IoT gateways                                                                   |         | Java     |
 | [OpenWrt](https://openwrt.org/)                                                                                                                                | OpenWrt is an embedded operating system based on the Linux kernel, primarily used on embedded devices to route network traffic | GPLv2   | C, Lua   |
 | [UBOS](http://ubos.net) <br> [![GitHub stars](https://img.shields.io/github/stars/uboslinux/ubos-admin.svg?style=social&label=Star&maxAge=2592000)]()          | UBOS is an Arch-derived Linux distro optimized for cost-efficient administration Personal Servers and Indie IoT Devices        | Linux   | many     |
+| [IoT DC3](https://github.com/pnoker/iot-dc3) <br> [![GitHub stars](https://img.shields.io/github/stars/pnoker/iot-dc3.svg?style=social&label=Star&maxAge=2592000)]() | Fully open-source, distributed industrial IoT platform built on Spring Cloud, with 28 built-in protocol drivers, AI-powered operations, and microservice architecture. ([Docs](https://docs.dc3.site)) | AGPL-3.0 | Java |
 
 ## Home Automation
 
