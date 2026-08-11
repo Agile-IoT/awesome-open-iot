@@ -131,6 +131,12 @@ More at: http://cbor.io/impls.html
 | [nanopb](https://github.com/nanopb/nanopb) <br> [![GitHub stars](https://img.shields.io/github/stars/nanopb/nanopb.svg?style=social&label=Star&maxAge=2592000)]()                            | Nanopb is a small code-size Protocol Buffers implementation in ansi C. It is especially suitable for use in microcontrollers, but fits any memory restricted system. | BSD-3   | C                                                        |
 |                                                                                                                                                                                              |                                                                                                                                                                      |         |                                                          |
 
+### Semantic Data Models
+
+| Name | Description | License | Language |
+|------|-------------|---------|----------|
+| [FoundryNet Canonical Schema](https://github.com/FoundryNet/canonical-schema) <br> [![GitHub stars](https://img.shields.io/github/stars/FoundryNet/canonical-schema.svg?style=social&label=Star&maxAge=2592000)]() | Open canonical vocabulary for industrial equipment telemetry. Defines 366 canonical fields and 16,908 mappings from real vendor tags across 18 OEM families, so telemetry from different manufacturers can be normalized to shared field names. Published as JSON and CSV. | MIT | JSON, CSV |
+
 ## Data Visualization
 
 See [awesome-dataviz](https://github.com/fasouto/awesome-dataviz).
